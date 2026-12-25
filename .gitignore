@@ -1,0 +1,23 @@
+# Object files and executables
+*.o
+*.obj
+*.exe
+*.out
+a.out
+*.dSYM/
+*.a
+*.so
+*.dll
+
+# Compiled programs have no extension: ignore them, keep sources, notes and Makefiles
+Day-*/*
+!Day-*/*.*
+!Day-*/Makefile
+
+# Files the examples create while running
+Day-*/*.dat
+Day-*/output*.txt
+
+# Editors
+.vscode/
+.idea/
