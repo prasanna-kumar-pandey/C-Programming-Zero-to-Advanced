@@ -1,5 +1,3 @@
-![C Programming course banner](images/banner.png)
-
 # 🔤 C Programming: Zero to Advanced (Day-wise)
 
 **109 days · 329 source files**
@@ -30,8 +28,6 @@ Every program in this repo was compiled with `gcc -std=c11 -Wall -Wextra` (zero 
 
 ## 🎯 Phases
 
-![How the days are spread across topics](images/roadmap.png)
-
 | Phase | What you learn |
 |-------|----------------|
 | **Introduction** | History and uses of C, installing GCC and VS Code, program structure, the build process, tokens and keywords |
@@ -52,7 +48,7 @@ Every program in this repo was compiled with `gcc -std=c11 -Wall -Wextra` (zero 
 
 **Prasanna Kumar Pandey**, NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110)
 
-Also by the author: [Python-Zero-to-Ultra-Advanced](https://github.com/prasanna6110/Python-Zero-to-Ultra-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL-Zero-to-Advanced](https://github.com/prasanna6110/SQL-Zero-to-Advanced)
+Also by the author: [Python-Zero-to-Advanced](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine-Learning-Zero-to-Advanced](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB-Zero-to-Advanced](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL-Zero-to-Advanced](https://github.com/prasanna6110/SQL-Zero-to-Advanced)
 
 If this course helps you, please ⭐ star the repo and share it!
 
