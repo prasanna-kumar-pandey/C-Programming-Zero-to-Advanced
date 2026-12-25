@@ -9,7 +9,7 @@ A complete, day-by-day C course: from your first `printf` to pointers, dynamic m
 ## 🛠️ Setup (Day 2 explains every step)
 1. Install a C compiler: **GCC** (Linux: `sudo apt install build-essential`, Windows: MSYS2/MinGW or Code::Blocks, macOS: `xcode-select --install`).
 2. Install an editor: **VS Code** with the C/C++ extension (or Code::Blocks / any editor).
-3. Clone this repo: `git clone https://github.com/prasanna6110/C-Programming-Zero-to-Advanced.git`
+3. Clone this repo: `git clone https://github.com/prasanna-kumar-pandey/C-Programming-Zero-to-Advanced.git`
 4. Start at **[Day 001](Day-001-What-is-C-and-Why-Learn-It/README.md)**.
 
 ## ▶️ Running an example
@@ -48,9 +48,9 @@ Every program in this repo was compiled with `gcc -std=c11 -Wall -Wextra` (zero 
 
 ## 👤 Author
 
-**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna6110](https://github.com/prasanna6110) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
+**Prasanna Kumar Pandey**, PhD Scholar (Electrical Engineering, Artificial Neural Networks), NIT Kurukshetra · GitHub: [@prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey) · LinkedIn: [prasanna-kumar-pandey](https://www.linkedin.com/in/prasanna-kumar-pandey)
 
-More from me: [Python](https://github.com/prasanna6110/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna6110/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna6110/MATLAB-Zero-to-Advanced) · [SQL](https://github.com/prasanna6110/SQL-Zero-to-Advanced) · [C++](https://github.com/prasanna6110/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna6110/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna6110/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna6110/AgentML-Studio)
+More from me: [Python](https://github.com/prasanna-kumar-pandey/Python-Zero-to-Advanced) · [Machine Learning](https://github.com/prasanna-kumar-pandey/Machine-Learning-Zero-to-Advanced) · [MATLAB](https://github.com/prasanna-kumar-pandey/MATLAB-Zero-to-Advanced) · [SQL](https://github.com/prasanna-kumar-pandey/SQL-Zero-to-Advanced) · [C++](https://github.com/prasanna-kumar-pandey/CPP-Zero-to-Advanced) · [Java](https://github.com/prasanna-kumar-pandey/Java-Zero-to-Advanced) · [DSA with Java](https://github.com/prasanna-kumar-pandey/DSA-with-Java) · [AgentML Studio](https://github.com/prasanna-kumar-pandey/AgentML-Studio)
 
 If this course helps you, please ⭐ star the repo and share it!
 
@@ -258,4 +258,4 @@ _The C output questions, theory questions and coding questions that come up agai
 
 ---
 
-Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna6110](https://github.com/prasanna6110)
+Made with ❤️ by **Prasanna Kumar Pandey** · [github.com/prasanna-kumar-pandey](https://github.com/prasanna-kumar-pandey)
