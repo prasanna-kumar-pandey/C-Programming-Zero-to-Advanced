@@ -1,3 +1,5 @@
+![C Programming course banner](images/banner.png)
+
 # 🔤 C Programming: Zero to Advanced (Day-wise)
 
 **109 days · 329 source files**
@@ -27,6 +29,8 @@ Some files contain lines like these (they are normal comments):
 Every program in this repo was compiled with `gcc -std=c11 -Wall -Wextra` (zero warnings) and run with the sample input under **AddressSanitizer** and **UndefinedBehaviorSanitizer**, which catch memory errors, leaks and undefined behaviour. Programs that demonstrate a mistake on purpose say so in a comment.
 
 ## 🎯 Phases
+
+![How the days are spread across topics](images/roadmap.png)
 
 | Phase | What you learn |
 |-------|----------------|
